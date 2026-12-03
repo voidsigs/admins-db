@@ -198,6 +198,15 @@
       "reason": "пидор",
       "notes": "пидор",
       "total_fines": 0
+    },
+    {
+      "nick": "Vlad_Conde",
+      "old_role": "Инспектор",
+      "old_dep": "Административная инспекция",
+      "fire_date": "2026-12-03",
+      "reason": "пидор",
+      "notes": "пидор",
+      "total_fines": 0
     }
   ],
   "rules": [
