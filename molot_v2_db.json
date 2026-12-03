@@ -296,7 +296,7 @@
       "bans_total": 0,
       "warns_total": 0,
       "complaints_correct": 0,
-      "complaints_incorrect": 0,
+      "complaints_incorrect": 999,
       "inspections_total": 0
     }
   ],
