@@ -270,6 +270,11 @@
   ],
   "logs": [
     {
+      "time": "03.12 20:26",
+      "actor": "[Руководитель проекта] Glav_Admin",
+      "action": "Вход в систему (Glav_Admin)"
+    },
+    {
       "time": "03.12 19:57",
       "actor": "[Руководитель проекта] Glav_Admin",
       "action": "Вход в систему (Glav_Admin)"
