@@ -25,12 +25,12 @@
       "chat_tag": "ВЫСШЕЕ РУКОВОДСТВО"
     },
     {
-      "id": "dep_1796310042",
-      "name": "Пидорас",
+      "id": "dep_1796310076",
+      "name": "Дилема",
       "color": "#AB47BC",
-      "track_reports": false,
+      "track_reports": true,
       "track_inspections": false,
-      "chat_tag": "ГЛАЗУНОВ"
+      "chat_tag": "ГАНДОН"
     }
   ],
   "roles": [
