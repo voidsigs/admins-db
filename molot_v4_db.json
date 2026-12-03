@@ -140,6 +140,44 @@
         "general",
         "admin"
       ]
+    },
+    {
+      "id": "role_1796315093",
+      "name": "Начальник инспекции",
+      "rank": 99,
+      "min_rank_to_manage": 0,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": false,
+        "view_forum": true,
+        "view_archive": false,
+        "view_logs": false,
+        "view_secrets": false,
+        "chat_official_tag": false,
+        "chat_moderate": false,
+        "manage_chats": false,
+        "manage_tasks": false,
+        "grade_tasks": false,
+        "issue_disciplinary": false,
+        "revoke_disciplinary": false,
+        "manage_notes": false,
+        "edit_stats": false,
+        "manage_weekly": false,
+        "hr_hire": false,
+        "hr_assign_own_dep": false,
+        "hr_assign_any_dep": false,
+        "hr_demote_own_dep": false,
+        "hr_demote_any_dep": false,
+        "hr_fire": false,
+        "forum_create_topic": true,
+        "forum_moderate": false,
+        "forum_manage_sections": false,
+        "manage_structure": false
+      },
+      "allowed_chats": [
+        "general"
+      ]
     }
   ],
   "chat_channels": [
@@ -259,6 +297,11 @@
   "weekly": [],
   "archive": [],
   "logs": [
+    {
+      "time": "03.12 19:24",
+      "actor": "[Руководитель проекта] Glav_Admin",
+      "action": "Создана новая должность «Начальник инспекции»"
+    },
     {
       "time": "03.12 19:23",
       "actor": "[Руководитель проекта] Glav_Admin",
