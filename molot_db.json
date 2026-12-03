@@ -146,33 +146,6 @@
       "complaints_correct": 50,
       "complaints_incorrect": 1,
       "inspections_total": 25
-    },
-    {
-      "id": 2,
-      "nick": "Vlad_Conde",
-      "pin": "8237",
-      "role_id": "role_inspector",
-      "dep_id": "dep_insp",
-      "status": "Работает",
-      "contract_type": "30 дней",
-      "hire_date": "2026-12-03",
-      "contract_end": "",
-      "vk": "",
-      "discord": "",
-      "email": "",
-      "online_today": 0.0,
-      "reports_today": 0,
-      "mutes_today": 0,
-      "bans_today": 0,
-      "warns_today": 0,
-      "online_total": 0.0,
-      "reports_total": 0,
-      "mutes_total": 0,
-      "bans_total": 0,
-      "warns_total": 0,
-      "complaints_correct": 0,
-      "complaints_incorrect": 0,
-      "inspections_total": 0
     }
   ],
   "tasks": [
@@ -189,7 +162,17 @@
   ],
   "disciplinary": [],
   "weekly": [],
-  "archive": [],
+  "archive": [
+    {
+      "nick": "Vlad_Conde",
+      "old_role": "Инспектор",
+      "old_dep": "Административная инспекция",
+      "fire_date": "2026-12-03",
+      "reason": "глазунов",
+      "notes": "чсп",
+      "total_fines": 0
+    }
+  ],
   "rules": [
     {
       "id": 1,
