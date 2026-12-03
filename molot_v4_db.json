@@ -259,6 +259,13 @@
           "text": "[H1]пенек[/H1][B]пенек[/B]\n[QUOTE]цитата[/QUOTE][RED]важно[/RED][GOLD]норма[/GOLD]",
           "image_url": "https://raw.githubusercontent.com/voidsigs/admins-db/main/images/img_1796315449043.png",
           "time": "2026-12-03 19:30"
+        },
+        {
+          "id": 2,
+          "author": "[Руководитель проекта] Glav_Admin",
+          "text": "[H1]Заголовок[/H1]Вася",
+          "image_url": "",
+          "time": "2026-12-03 19:31"
         }
       ]
     },
