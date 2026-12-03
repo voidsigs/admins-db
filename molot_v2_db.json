@@ -199,6 +199,25 @@
   ],
   "forum_topics": [
     {
+      "id": 2,
+      "section_id": "sec_1796311489",
+      "prefix_id": "pref_important",
+      "title": "гандон",
+      "author": "🛡️ [ВЫСШЕЕ РУКОВОДСТВО]",
+      "pinned": false,
+      "locked": false,
+      "created_at": "2026-12-03 18:25",
+      "posts": [
+        {
+          "id": 1,
+          "author": "🛡️ [ВЫСШЕЕ РУКОВОДСТВО]",
+          "text": "пидорас",
+          "image_url": "",
+          "time": "2026-12-03 18:25"
+        }
+      ]
+    },
+    {
       "id": 1,
       "section_id": "sec_decrees",
       "prefix_id": "pref_important",
