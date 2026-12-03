@@ -202,6 +202,14 @@
       "guest_can_post": true,
       "guest_can_reply": true,
       "form_template": "1. Ваш ник:\n2. Ник нарушителя:\n3. Суть нарушения:\n4. Скриншот доказательств:"
+    },
+    {
+      "id": "sec_1796323172",
+      "name": "пень",
+      "desc": "пень",
+      "guest_can_post": false,
+      "guest_can_reply": false,
+      "form_template": ""
     }
   ],
   "forum_topics": [
@@ -269,6 +277,11 @@
     }
   ],
   "logs": [
+    {
+      "time": "03.12 21:39",
+      "actor": "[Руководитель проекта] Glav_Admin",
+      "action": "Создан раздел портала «пень»"
+    },
     {
       "time": "03.12 20:28",
       "actor": "[Руководитель проекта] Glav_Admin",
