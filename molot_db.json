@@ -23,6 +23,14 @@
       "track_reports": false,
       "track_inspections": true,
       "chat_tag": "ВЫСШЕЕ РУКОВОДСТВО"
+    },
+    {
+      "id": "dep_1796310042",
+      "name": "Пидорас",
+      "color": "#AB47BC",
+      "track_reports": false,
+      "track_inspections": false,
+      "chat_tag": "ГЛАЗУНОВ"
     }
   ],
   "roles": [
