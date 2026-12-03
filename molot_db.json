@@ -1,0 +1,193 @@
+{
+  "departments": [
+    {
+      "id": "dep_admin",
+      "name": "Администрация",
+      "color": "#1E88E5",
+      "track_reports": true,
+      "track_inspections": false,
+      "chat_tag": "АДМИНИСТРАЦИЯ"
+    },
+    {
+      "id": "dep_insp",
+      "name": "Административная инспекция",
+      "color": "#D32F2F",
+      "track_reports": false,
+      "track_inspections": true,
+      "chat_tag": "АДМИНИСТРАТИВНАЯ ИНСПЕКЦИЯ"
+    },
+    {
+      "id": "dep_hq",
+      "name": "Высшее руководство",
+      "color": "#FFB300",
+      "track_reports": false,
+      "track_inspections": true,
+      "chat_tag": "ВЫСШЕЕ РУКОВОДСТВО"
+    }
+  ],
+  "roles": [
+    {
+      "id": "role_creator",
+      "name": "Создатель / Руководитель",
+      "rank": 100,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": true,
+        "view_rules": true,
+        "view_archive": true,
+        "view_secrets": true,
+        "chat_general": true,
+        "chat_admin": true,
+        "chat_inspection": true,
+        "chat_official_tag": true,
+        "chat_moderate": true,
+        "manage_tasks": true,
+        "grade_tasks": true,
+        "issue_disciplinary": true,
+        "revoke_disciplinary": true,
+        "edit_stats": true,
+        "manage_weekly": true,
+        "edit_rules": true,
+        "manage_hr": true,
+        "archive_hr": true,
+        "manage_structure": true
+      }
+    },
+    {
+      "id": "role_inspector",
+      "name": "Инспектор",
+      "rank": 70,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": true,
+        "view_rules": true,
+        "view_archive": true,
+        "view_secrets": false,
+        "chat_general": true,
+        "chat_admin": false,
+        "chat_inspection": true,
+        "chat_official_tag": true,
+        "chat_moderate": false,
+        "manage_tasks": true,
+        "grade_tasks": true,
+        "issue_disciplinary": true,
+        "revoke_disciplinary": false,
+        "edit_stats": false,
+        "manage_weekly": true,
+        "edit_rules": false,
+        "manage_hr": false,
+        "archive_hr": false,
+        "manage_structure": false
+      }
+    },
+    {
+      "id": "role_admin",
+      "name": "Администратор",
+      "rank": 30,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": true,
+        "view_rules": true,
+        "view_archive": false,
+        "view_secrets": false,
+        "chat_general": true,
+        "chat_admin": true,
+        "chat_inspection": false,
+        "chat_official_tag": false,
+        "chat_moderate": false,
+        "manage_tasks": false,
+        "grade_tasks": false,
+        "issue_disciplinary": false,
+        "revoke_disciplinary": false,
+        "edit_stats": false,
+        "manage_weekly": false,
+        "edit_rules": false,
+        "manage_hr": false,
+        "archive_hr": false,
+        "manage_structure": false
+      }
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "nick": "Glav_Admin",
+      "pin": "7777",
+      "role_id": "role_creator",
+      "dep_id": "dep_hq",
+      "status": "Работает",
+      "contract_type": "Бессрочный",
+      "hire_date": "2025-01-01",
+      "contract_end": "",
+      "vk": "https://vk.com",
+      "discord": "creator#0001",
+      "email": "",
+      "online_today": 2.5,
+      "reports_today": 15,
+      "mutes_today": 1,
+      "bans_today": 0,
+      "warns_today": 0,
+      "online_total": 420.0,
+      "reports_total": 3100,
+      "mutes_total": 120,
+      "bans_total": 45,
+      "warns_total": 30,
+      "complaints_correct": 50,
+      "complaints_incorrect": 1,
+      "inspections_total": 25
+    },
+    {
+      "id": 2,
+      "nick": "Vlad_Conde",
+      "pin": "8237",
+      "role_id": "role_inspector",
+      "dep_id": "dep_insp",
+      "status": "Работает",
+      "contract_type": "30 дней",
+      "hire_date": "2026-12-03",
+      "contract_end": "",
+      "vk": "",
+      "discord": "",
+      "email": "",
+      "online_today": 0.0,
+      "reports_today": 0,
+      "mutes_today": 0,
+      "bans_today": 0,
+      "warns_today": 0,
+      "online_total": 0.0,
+      "reports_total": 0,
+      "mutes_total": 0,
+      "bans_total": 0,
+      "warns_total": 0,
+      "complaints_correct": 0,
+      "complaints_incorrect": 0,
+      "inspections_total": 0
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "emp_id": 1,
+      "title": "Бить вовку",
+      "desc": "выдать пиздюлей",
+      "start_date": "2026-12-03",
+      "deadline": "2026-12-06",
+      "status": "Текущее",
+      "grade": ""
+    }
+  ],
+  "disciplinary": [],
+  "weekly": [],
+  "archive": [],
+  "rules": [
+    {
+      "id": 1,
+      "category": "Общий Устав",
+      "title": "1.1 Принцип железной дисциплины",
+      "content": "Каждый сотрудник администрации и инспекции обязан соблюдать регламент проекта и выполнять недельную норму (14 часов онлайна и 210 репортов)."
+    }
+  ]
+}
