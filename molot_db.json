@@ -23,14 +23,6 @@
       "track_reports": false,
       "track_inspections": true,
       "chat_tag": "ВЫСШЕЕ РУКОВОДСТВО"
-    },
-    {
-      "id": "dep_1796310076",
-      "name": "Дилема",
-      "color": "#AB47BC",
-      "track_reports": true,
-      "track_inspections": false,
-      "chat_tag": "ГАНДОН"
     }
   ],
   "roles": [
@@ -103,6 +95,34 @@
         "view_secrets": false,
         "chat_general": true,
         "chat_admin": true,
+        "chat_inspection": false,
+        "chat_official_tag": false,
+        "chat_moderate": false,
+        "manage_tasks": false,
+        "grade_tasks": false,
+        "issue_disciplinary": false,
+        "revoke_disciplinary": false,
+        "edit_stats": false,
+        "manage_weekly": false,
+        "edit_rules": false,
+        "manage_hr": false,
+        "archive_hr": false,
+        "manage_structure": false
+      }
+    },
+    {
+      "id": "role_1796310122",
+      "name": "Глазунов",
+      "rank": 1,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": false,
+        "view_rules": true,
+        "view_archive": false,
+        "view_secrets": false,
+        "chat_general": true,
+        "chat_admin": false,
         "chat_inspection": false,
         "chat_official_tag": false,
         "chat_moderate": false,
