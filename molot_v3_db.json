@@ -1,0 +1,258 @@
+{
+  "departments": [
+    {
+      "id": "dep_admin",
+      "name": "Администрация",
+      "color": "#1E88E5",
+      "track_reports": true,
+      "track_inspections": false,
+      "chat_tag": "АДМИНИСТРАЦИЯ"
+    },
+    {
+      "id": "dep_insp",
+      "name": "Административная инспекция",
+      "color": "#D32F2F",
+      "track_reports": false,
+      "track_inspections": true,
+      "chat_tag": "АДМИНИСТРАТИВНАЯ ИНСПЕКЦИЯ"
+    },
+    {
+      "id": "dep_hq",
+      "name": "Высшее руководство",
+      "color": "#FFB300",
+      "track_reports": false,
+      "track_inspections": true,
+      "chat_tag": "ВЫСШЕЕ РУКОВОДСТВО"
+    }
+  ],
+  "roles": [
+    {
+      "id": "role_creator",
+      "name": "Создатель / Руководитель",
+      "rank": 100,
+      "min_rank_to_manage": 0,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": true,
+        "view_forum": true,
+        "view_archive": true,
+        "view_secrets": true,
+        "chat_official_tag": true,
+        "chat_moderate": true,
+        "manage_chats": true,
+        "manage_tasks": true,
+        "grade_tasks": true,
+        "issue_disciplinary": true,
+        "revoke_disciplinary": true,
+        "edit_stats": true,
+        "manage_weekly": true,
+        "hr_hire": true,
+        "hr_assign_own_dep": true,
+        "hr_assign_any_dep": true,
+        "hr_demote_own_dep": true,
+        "hr_demote_any_dep": true,
+        "hr_fire": true,
+        "forum_create_topic": true,
+        "forum_moderate": true,
+        "forum_manage_sections": true,
+        "manage_structure": true
+      },
+      "allowed_chats": [
+        "general",
+        "admin",
+        "inspection"
+      ]
+    },
+    {
+      "id": "role_inspector",
+      "name": "Инспектор",
+      "rank": 70,
+      "min_rank_to_manage": 60,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": true,
+        "view_forum": true,
+        "view_archive": true,
+        "view_secrets": false,
+        "chat_official_tag": true,
+        "chat_moderate": false,
+        "manage_chats": false,
+        "manage_tasks": true,
+        "grade_tasks": true,
+        "issue_disciplinary": true,
+        "revoke_disciplinary": false,
+        "edit_stats": false,
+        "manage_weekly": true,
+        "hr_hire": false,
+        "hr_assign_own_dep": false,
+        "hr_assign_any_dep": false,
+        "hr_demote_own_dep": false,
+        "hr_demote_any_dep": true,
+        "hr_fire": true,
+        "forum_create_topic": true,
+        "forum_moderate": true,
+        "forum_manage_sections": false,
+        "manage_structure": false
+      },
+      "allowed_chats": [
+        "general",
+        "inspection"
+      ]
+    },
+    {
+      "id": "role_admin",
+      "name": "Администратор",
+      "rank": 30,
+      "min_rank_to_manage": 999,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": true,
+        "view_forum": true,
+        "view_archive": false,
+        "view_secrets": false,
+        "chat_official_tag": false,
+        "chat_moderate": false,
+        "manage_chats": false,
+        "manage_tasks": false,
+        "grade_tasks": false,
+        "issue_disciplinary": false,
+        "revoke_disciplinary": false,
+        "edit_stats": false,
+        "manage_weekly": false,
+        "hr_hire": false,
+        "hr_assign_own_dep": false,
+        "hr_assign_any_dep": false,
+        "hr_demote_own_dep": false,
+        "hr_demote_any_dep": false,
+        "hr_fire": false,
+        "forum_create_topic": true,
+        "forum_moderate": false,
+        "forum_manage_sections": false,
+        "manage_structure": false
+      },
+      "allowed_chats": [
+        "general",
+        "admin"
+      ]
+    }
+  ],
+  "chat_channels": [
+    {
+      "id": "general",
+      "name": "Общий Штаб"
+    },
+    {
+      "id": "admin",
+      "name": "Канал Администрации"
+    },
+    {
+      "id": "inspection",
+      "name": "Канал Инспекции"
+    }
+  ],
+  "forum_prefixes": [
+    {
+      "id": "pref_important",
+      "name": "ВАЖНО",
+      "color": "#D32F2F"
+    },
+    {
+      "id": "pref_review",
+      "name": "НА РАССМОТРЕНИИ",
+      "color": "#F57C00"
+    },
+    {
+      "id": "pref_approved",
+      "name": "ОДОБРЕНО",
+      "color": "#2E7D32"
+    },
+    {
+      "id": "pref_rejected",
+      "name": "ОТКАЗАНО",
+      "color": "#546E7A"
+    }
+  ],
+  "forum_sections": [
+    {
+      "id": "sec_apps",
+      "name": "Заявки в Администрацию (Доступно Гостям)",
+      "desc": "Подача анкет на пост администратора или стажёра инспекции",
+      "guest_can_post": true,
+      "guest_can_reply": true,
+      "form_template": "1. Ваш игровой Nick_Name:\n2. Ваш реальный возраст:\n3. Ваш Discord и VK:\n4. Опыт администрирования:\n5. Почему именно вы?:"
+    },
+    {
+      "id": "sec_decrees",
+      "name": "Указы и Регламент (Устав)",
+      "desc": "Официальные постановления руководства и кодекс дисциплины",
+      "guest_can_post": false,
+      "guest_can_reply": false,
+      "form_template": ""
+    },
+    {
+      "id": "sec_complaints",
+      "name": "Жалобы и Рапорты Инспекции",
+      "desc": "Разбор нарушений состава и доказательства",
+      "guest_can_post": true,
+      "guest_can_reply": true,
+      "form_template": "1. Ваш ник:\n2. Ник нарушителя:\n3. Суть нарушения:\n4. Скриншот доказательств:"
+    }
+  ],
+  "forum_topics": [
+    {
+      "id": 1,
+      "section_id": "sec_decrees",
+      "prefix_id": "pref_important",
+      "title": "1.1 Принцип железной дисциплины МОЛОТ-1",
+      "author": "🛡️ [ВЫСШЕЕ РУКОВОДСТВО]",
+      "pinned": true,
+      "locked": false,
+      "created_at": "2026-12-03 18:00",
+      "posts": [
+        {
+          "id": 1,
+          "author": "🛡️ [ВЫСШЕЕ РУКОВОДСТВО]",
+          "text": "[H1]Кодекс Высшего Руководства[/H1]\n[QUOTE]Порядок в штабе держится на неукоснительном соблюдении регламента.[/QUOTE]\nКаждый сотрудник администрации обязан выполнять недельную норму ([GOLD]14 часов[/GOLD] онлайна и [GOLD]210 репортов[/GOLD]).",
+          "image_url": "",
+          "time": "2026-12-03 18:00"
+        }
+      ]
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "nick": "Glav_Admin",
+      "pin": "7777",
+      "role_id": "role_creator",
+      "dep_id": "dep_hq",
+      "status": "Работает",
+      "contract_type": "Бессрочный",
+      "hire_date": "2025-01-01",
+      "contract_end": "",
+      "vk": "https://vk.com",
+      "discord": "creator#0001",
+      "email": "",
+      "online_today": 2.5,
+      "reports_today": 15,
+      "mutes_today": 1,
+      "bans_today": 0,
+      "warns_today": 0,
+      "online_total": 420.0,
+      "reports_total": 3100,
+      "mutes_total": 120,
+      "bans_total": 45,
+      "warns_total": 30,
+      "complaints_correct": 50,
+      "complaints_incorrect": 1,
+      "inspections_total": 25
+    }
+  ],
+  "tasks": [],
+  "disciplinary": [],
+  "weekly": [],
+  "archive": []
+}
