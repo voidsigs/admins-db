@@ -300,6 +300,34 @@
       "complaints_correct": 0,
       "complaints_incorrect": 0,
       "inspections_total": 0
+    },
+    {
+      "id": 2,
+      "nick": "Ангелина",
+      "pin": "0000",
+      "role_id": "role_1796373385",
+      "dep_id": "dep_admin",
+      "status": "Испытательный срок",
+      "contract_type": "30 дней",
+      "hire_date": "2026-12-04",
+      "contract_end": "",
+      "vk": "",
+      "discord": "",
+      "email": "",
+      "notes": [],
+      "online_today": 0.0,
+      "reports_today": 0,
+      "mutes_today": 0,
+      "bans_today": 0,
+      "warns_today": 0,
+      "online_total": 0.0,
+      "reports_total": 0,
+      "mutes_total": 0,
+      "bans_total": 0,
+      "warns_total": 0,
+      "complaints_correct": 0,
+      "complaints_incorrect": 0,
+      "inspections_total": 0
     }
   ],
   "tasks": [],
@@ -317,6 +345,11 @@
     }
   ],
   "logs": [
+    {
+      "time": "04.12 11:38",
+      "actor": "[Руководитель проекта] Glav_Admin",
+      "action": "Зачислен в штат новый сотрудник: Ангелина (Зам. Управляющего)"
+    },
     {
       "time": "04.12 11:37",
       "actor": "[Руководитель проекта] Glav_Admin",
