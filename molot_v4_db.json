@@ -140,6 +140,44 @@
         "general",
         "admin"
       ]
+    },
+    {
+      "id": "role_1796373385",
+      "name": "Зам. Управляющего",
+      "rank": 90,
+      "min_rank_to_manage": 0,
+      "permissions": {
+        "view_roster": true,
+        "view_honor": true,
+        "view_weekly": false,
+        "view_forum": true,
+        "view_archive": false,
+        "view_logs": false,
+        "view_secrets": false,
+        "chat_official_tag": false,
+        "chat_moderate": false,
+        "manage_chats": false,
+        "manage_tasks": false,
+        "grade_tasks": false,
+        "issue_disciplinary": false,
+        "revoke_disciplinary": false,
+        "manage_notes": false,
+        "edit_stats": false,
+        "manage_weekly": false,
+        "hr_hire": false,
+        "hr_assign_own_dep": false,
+        "hr_assign_any_dep": false,
+        "hr_demote_own_dep": false,
+        "hr_demote_any_dep": false,
+        "hr_fire": false,
+        "forum_create_topic": true,
+        "forum_moderate": false,
+        "forum_manage_sections": false,
+        "manage_structure": false
+      },
+      "allowed_chats": [
+        "general"
+      ]
     }
   ],
   "chat_channels": [
@@ -277,6 +315,11 @@
     }
   ],
   "logs": [
+    {
+      "time": "04.12 11:36",
+      "actor": "[Руководитель проекта] Glav_Admin",
+      "action": "Создана новая должность «Зам. Управляющего»"
+    },
     {
       "time": "04.12 11:35",
       "actor": "[Руководитель проекта] Glav_Admin",
