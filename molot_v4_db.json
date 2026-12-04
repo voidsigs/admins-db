@@ -149,34 +149,36 @@
       "permissions": {
         "view_roster": true,
         "view_honor": true,
-        "view_weekly": false,
+        "view_weekly": true,
         "view_forum": true,
-        "view_archive": false,
-        "view_logs": false,
-        "view_secrets": false,
-        "chat_official_tag": false,
-        "chat_moderate": false,
-        "manage_chats": false,
-        "manage_tasks": false,
-        "grade_tasks": false,
-        "issue_disciplinary": false,
-        "revoke_disciplinary": false,
-        "manage_notes": false,
-        "edit_stats": false,
-        "manage_weekly": false,
-        "hr_hire": false,
-        "hr_assign_own_dep": false,
-        "hr_assign_any_dep": false,
-        "hr_demote_own_dep": false,
-        "hr_demote_any_dep": false,
-        "hr_fire": false,
+        "view_archive": true,
+        "view_logs": true,
+        "view_secrets": true,
+        "chat_official_tag": true,
+        "chat_moderate": true,
+        "manage_chats": true,
+        "manage_tasks": true,
+        "grade_tasks": true,
+        "issue_disciplinary": true,
+        "revoke_disciplinary": true,
+        "manage_notes": true,
+        "edit_stats": true,
+        "manage_weekly": true,
+        "hr_hire": true,
+        "hr_assign_own_dep": true,
+        "hr_assign_any_dep": true,
+        "hr_demote_own_dep": true,
+        "hr_demote_any_dep": true,
+        "hr_fire": true,
         "forum_create_topic": true,
-        "forum_moderate": false,
-        "forum_manage_sections": false,
+        "forum_moderate": true,
+        "forum_manage_sections": true,
         "manage_structure": false
       },
       "allowed_chats": [
-        "general"
+        "general",
+        "admin",
+        "inspection"
       ]
     }
   ],
@@ -315,6 +317,11 @@
     }
   ],
   "logs": [
+    {
+      "time": "04.12 11:37",
+      "actor": "[Руководитель проекта] Glav_Admin",
+      "action": "Изменены права доступа для роли «Зам. Управляющего»"
+    },
     {
       "time": "04.12 11:36",
       "actor": "[Руководитель проекта] Glav_Admin",
